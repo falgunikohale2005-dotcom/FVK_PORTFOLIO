@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bajaj College of Science</title>
+    <link rel="stylesheet" href="collegewebsite.css">
+</head>
+<body>
+    <aside style="padding: .65rem 1rem; background: #244c39; color: white">
+        <a href="../index.html" style="color: inherit">Back to portfolio</a>
+        <span> · Demo forms validate inputs in your browser.</span>
+    </aside>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">Bajaj College of Science</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#registration">Registration</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Bajaj College of Science</h1>
+            <p>Learn Today, Lead Tomorrow</p>
+            <a href="#registration" class="btn">Apply for Admission</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Our College</h2>
+        <p>
+            Bajaj College of Science is a place where students can
+            develop their knowledge, skills and confidence.
+            Our aim is to provide quality education and create
+            opportunities for students to achieve their goals.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Quality Education</h3>
+                <p>We focus on providing a good learning experience.</p>
+            </div>
+
+            <div class="card">
+                <h3>Experienced Teachers</h3>
+                <p>Learn from dedicated and supportive teachers.</p>
+            </div>
+
+            <div class="card">
+                <h3>Student Development</h3>
+                <p>Improve knowledge, skills and confidence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration" class="section registration">
+        <h2>Student Registration Form</h2>
+
+        <form id="registrationForm">
+            <label>Full Name:</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter your full name" required>
+
+            <label>Email Address:</label>
+            <input type="email" id="studentEmail"
+                   placeholder="Enter your email" required>
+
+            <label>Mobile Number:</label>
+            <input type="tel" id="mobile"
+                   placeholder="Enter 10 digit mobile number"
+                   pattern="[0-9]{10}" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" id="dob" required>
+
+            <label>Gender:</label>
+            <select id="gender" required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label>Select Course:</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>B.Sc Computer Science</option>
+                <option>B.Sc Mathematics</option>
+                <option>B.Sc Physics</option>
+                <option>B.Sc Chemistry</option>
+            </select>
+
+            <label>Address:</label>
+            <textarea id="address"
+                      placeholder="Enter your address"
+                      required></textarea>
+
+            <button type="submit" class="btn">Submit Registration</button>
+        </form>
+
+        <p id="registrationMessage"></p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+
+        <div class="contact-info">
+            <p><strong>College:</strong> Bajaj College of Science</p>
+            <p><strong>Address:</strong> Add your college address here</p>
+            <p><strong>Email:</strong> college@example.com</p>
+            <p><strong>Phone:</strong> +91 9876543210</p>
+        </div>
+
+        <h3>Send Us a Message</h3>
+
+        <form id="contactForm">
+            <input type="text" id="contactName"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="contactEmail"
+                   placeholder="Your Email" required>
+
+            <textarea id="contactMessage"
+                      placeholder="Write your message"
+                      required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <p id="contactResponse"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Bajaj College of Science. All Rights Reserved.</p>
+        <p>Designed using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="collegewebsite.js"></script>
+</body>
+</html>

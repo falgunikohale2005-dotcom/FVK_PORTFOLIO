@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Shopping</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<a href="../index.html" style="display:block;padding:.65rem 1rem;background:#244c39;color:white">Back to portfolio</a>
+
+<header>
+    <h1>ShopEase</h1>
+    <input type="text" id="search" placeholder="Search products...">
+    <button onclick="showCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+</header>
+
+<nav>
+    <button onclick="filterProducts('All')">All</button>
+    <button onclick="filterProducts('Fashion')">Fashion</button>
+    <button onclick="filterProducts('Electronics')">Electronics</button>
+    <button onclick="filterProducts('Shoes')">Shoes</button>
+    <button onclick="filterProducts('Accessories')">Accessories</button>
+</nav>
+
+<section class="banner">
+    <h2>Big Shopping Sale!</h2>
+    <p>Discover amazing products at amazing prices.</p>
+    <button onclick="filterProducts('All')">Shop Now</button>
+</section>
+
+<main>
+    <h2>Our Products</h2>
+    <div id="products" class="products"></div>
+</main>
+
+<section id="cart-section" class="cart-section">
+    <h2>My Shopping Cart</h2>
+    <div id="cart-items"></div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button onclick="checkout()">Checkout</button>
+    <button onclick="closeCart()">Continue Shopping</button>
+</section>
+
+<footer>
+    <p>© 2026 ShopEase. All Rights Reserved.</p>
+</footer>
+
+<script src="shope.js"></script>
+</body>
+</html>
